@@ -1,4 +1,4 @@
-# ⛩️🦖 Godzenlla
+# ⛩️🦖 Godzenlla
 
 Zen garden benchmarks with some Godzilla action!
 
@@ -16,12 +16,14 @@ No speed benchmarks on purpose. Only the final result of the first shot.
 
 ### Qwen 4 35B A3B
 
-- [Result with Q8_K_XL, kv cache f16, context 524288](results/qwen4-35b)
+- [LIVE 🎮](results/qwen4-35b/index.html)
+
+- [Source code](https://github.com/laurentpayot/godzenlla/tree/main/results/qwen4-35b)
 
 - [Unsloth’s quants](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)
 
 <details>
-<summary>Script</summary>
+<summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 524288</summary>
 
 ```bash
 llama-server \
@@ -54,12 +56,14 @@ llama-server \
 
 ### NemoChonk Nano 95B A7B Preview
 
-- [Result with Q8_K_XL, kv cache f16, context 524288](results/nemochonk-nano)
+- [LIVE 🎮](results/nemochonk-nano/dist/index.html)
+
+- [Source code](https://github.com/laurentpayot/godzenlla/tree/main/results/nemochonk-nano)
 
 - [Unsloth’s quants](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF)
 
 <details>
-<summary>Script</summary>
+<summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 524288</summary>
 
 ```bash
 llama-server \
