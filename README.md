@@ -27,7 +27,7 @@ No speed benchmarks on purpose. Only the final result of the first shot.
 <details>
 <summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 524288</summary>
 
-```bash
+<pre>
 llama-server \
   --model Qwen4-35B-A3B-UD-Q8_K_XL.gguf \
   --mmproj mmproj-BF16.gguf \
@@ -52,7 +52,7 @@ llama-server \
   --no-ui \
   --port 8012 \
   --host 0.0.0.0
-```
+</pre>
 </details>
 
 ### NemoChonk Nano 95B A7B Preview
@@ -68,7 +68,7 @@ llama-server \
 <details>
 <summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 524288</summary>
 
-```bash
+<pre>
 llama-server \
   --model NemoChonk-Nano-95B-A7B-Preview-UD-Q8_K_XL.gguf \
   --mmproj mmproj-BF16.gguf \
@@ -93,5 +93,5 @@ llama-server \
   --no-ui \
   --port 8012 \
   --host 0.0.0.0
-```
+</pre>
 </details>
