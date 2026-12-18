@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>Karesansui — 10m Godzilla</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2312161e'/%3E%3Cpath d='M4 9h24M6 9v18M26 9v18M5 14h22' stroke='%23d8452f' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M2 6q14-4 28 0' stroke='%23f0a13a' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="./styles.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+
+<div id="loading">
+  <div class="spinner"></div>
+  <p>Cultivating the garden…</p>
+</div>
+
+<header id="topbar">
+  <div class="title">
+    <h1>枯山水 <span>Karesansui Garden</span></h1>
+    <p class="sub">A hand-built Japanese garden. Something 10 metres tall is coming.</p>
+  </div>
+  <div id="hud-stats"></div>
+</header>
+
+<div id="ruin-wrap"><div id="ruin-bar"></div></div>
+
+<div id="banner" class="hidden">
+  <b>⚠ EVACUATION ORDER</b> — Godzilla has entered the garden. Drag to orbit, scroll to zoom.
+</div>
+
+<div id="lan">
+  <span>Network users:</span> <code id="lan-url">…</code>
+</div>
+
+<footer id="controls">
+  <button id="btn-release" class="primary">🦖 RELEASE GODZILLA</button>
+  <div class="row">
+    <button id="btn-roar" title="Space">📢 ROAR</button>
+    <button id="btn-breath" title="B">☢️ ATOMIC BREATH</button>
+    <button id="btn-stomp" title="S">🦶 STOMP</button>
+    <button id="btn-reset" title="R">🧹 REBUILD GARDEN</button>
+    <button id="btn-cam">🎥 Camera: follow</button>
+    <button id="btn-sound">🔊 Sound: on</button>
+  </div>
+  <p class="hint">
+    <kbd>Space</kbd> roar / release · <kbd>B</kbd> breath · <kbd>S</kbd> stomp ·
+    <kbd>R</kbd> rebuild · <kbd>C</kbd> camera · <kbd>M</kbd> mute
+  </p>
+</footer>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
