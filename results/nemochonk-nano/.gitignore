@@ -1,5 +1,5 @@
 node_modules/
-dist/
+# dist/ # modified by @laurentpayot
 .vite/
 *.log
 .DS_Store
