@@ -12,7 +12,7 @@ AMD Strix Halo 128GB with Ubuntu 26.10 running a [llama.cpp](https://github.com/
 
 ## Results
 
-No speed benchmarks on purpose. Only the final result of the first shot.
+No speed benchmarks on purpose. Only the first shot result.
 
 ### Qwen 4 35B A3B
 
@@ -26,7 +26,6 @@ No speed benchmarks on purpose. Only the final result of the first shot.
 
 <details>
 <summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 524288</summary>
-
 <pre>
 llama-server \
   --model Qwen4-35B-A3B-UD-Q8_K_XL.gguf \
@@ -67,7 +66,6 @@ llama-server \
 
 <details>
 <summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 524288</summary>
-
 <pre>
 llama-server \
   --model NemoChonk-Nano-95B-A7B-Preview-UD-Q8_K_XL.gguf \
