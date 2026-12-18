@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#d8d6c5" />
+    <meta name="description" content="A detailed, interactive Japanese garden. A quiet place — until Godzilla arrives." />
+    <title>Kokoro — A Japanese Garden</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main id="app">
+      <div id="scene" aria-label="Interactive 3D Japanese garden"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="Kokoro home">
+          <span class="brand-mark">神</span>
+          <span class="brand-copy"><strong>KOKORO</strong><small>JAPANESE GARDEN</small></span>
+        </a>
+        <div class="header-actions">
+          <span class="live-indicator"><i></i> REAL-TIME WORLD</span>
+          <button id="sound-toggle" class="text-button" type="button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Zm4 4c1.3 1.7 1.3 4.3 0 6m3-9c3.3 3.3 3.3 8.7 0 12"/></svg>
+            <span>SOUND OFF</span>
+          </button>
+          <button id="info-button" class="icon-button" type="button" aria-label="About this experience">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v6m0-10v.2"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero-copy" aria-labelledby="page-title">
+        <p class="eyebrow"><span></span> A STUDY IN STILLNESS</p>
+        <h1 id="page-title">The garden<br /><em>before the storm.</em></h1>
+        <p class="hero-description">A quiet place in the heart of Kyoto.<br />A perfect balance of water, stone &amp; time.</p>
+        <div class="japanese-caption" lang="ja">静かな庭、永遠の時間。</div>
+      </section>
+
+      <aside class="chapter-rail" aria-hidden="true">
+        <span>35.0116° N</span><i></i><span>135.7681° E</span>
+      </aside>
+
+      <section id="control-panel" class="control-panel" aria-live="polite">
+        <div class="panel-heading">
+          <p class="eyebrow danger"><span></span> AN INTERVENTION</p>
+          <span class="panel-index">01 / 02</span>
+        </div>
+        <div id="idle-content">
+          <h2>Let the garden<br /> meet its end.</h2>
+          <p>One king. Ten meters. No survivors.</p>
+          <button id="release-button" class="release-button" type="button">
+            <span>RELEASE GODZILLA</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
+          </button>
+          <div class="panel-footnote"><span>10 M</span><i></i><span>TOTAL DESTRUCTION</span></div>
+        </div>
+        <div id="active-content" hidden>
+          <div class="status-row"><span id="status-dot"></span><p id="status-label">GODZILLA APPROACHING</p></div>
+          <h2 id="status-title">The stillness<br />is over.</h2>
+          <div class="destruction-meter">
+            <div><span>GARDEN ERASED</span><strong id="destruction-count">00 / 30</strong></div>
+            <div class="meter-track"><i id="meter-fill"></i></div>
+          </div>
+          <button id="reset-button" class="reset-button" type="button" disabled>
+            <span>RESTORE THE GARDEN</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7m-1 3v-6h6"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <div class="scene-hint">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="17" rx="5"/><path d="M12 6v4"/></svg>
+        <span>DRAG TO ORBIT <i>·</i> SCROLL TO EXPLORE</span>
+      </div>
+
+      <div id="phase-banner" class="phase-banner" hidden><span>神</span><p id="phase-text">THE KING HAS ARRIVED</p></div>
+      <div id="toast" class="toast" role="status" hidden></div>
+
+      <dialog id="info-dialog" class="info-dialog">
+        <button id="close-info" class="dialog-close icon-button" type="button" aria-label="Close information">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+        <p class="eyebrow"><span></span> ABOUT KOKORO</p>
+        <h2>A moment of calm.<br /><em>A moment of chaos.</em></h2>
+        <p>This small world is built entirely in Three.js — no image assets, just geometry, light, and a little Japanese imagination.</p>
+        <div class="info-grid">
+          <div><strong>01</strong><p>Explore the garden by dragging to orbit and scrolling to zoom.</p></div>
+          <div><strong>02</strong><p>Release the 10-meter Godzilla and watch every garden element fall.</p></div>
+          <div><strong>03</strong><p>Restore the scene at any time. Sound is generated locally in your browser.</p></div>
+        </div>
+        <p class="dialog-note">Best experienced with sound on. A fictional, interactive destruction experience.</p>
+      </dialog>
+
+      <div id="loading" class="loading-screen">
+        <div class="loading-mark">神</div>
+        <p>KOKORO</p>
+        <div class="loading-line"><i></i></div>
+        <span>CULTIVATING A SMALL WORLD</span>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

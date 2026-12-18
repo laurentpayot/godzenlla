@@ -1,0 +1,19 @@
+{
+  "name": "kokoro-garden",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An interactive Japanese garden and 10-meter Godzilla rampage in Three.js",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "preview": "npm run build && npm start"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
