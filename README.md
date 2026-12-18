@@ -18,7 +18,7 @@ No speed benchmarks on purpose. Only the first shot result.
 
 ![qwen4-35b](screenshots/qwen4-35b.png)
 
-- [LIVE 🎮](results/qwen4-35b/index.html)
+- [PLAY 🎮](results/qwen4-35b/index.html)
 
 - [Source code](https://github.com/laurentpayot/godzenlla/tree/main/results/qwen4-35b)
 
@@ -58,7 +58,7 @@ llama-server \
 
 ![nemochonk-nano](screenshots/nemochonk-nano.png)
 
-- [LIVE 🎮](results/nemochonk-nano/dist/index.html)
+- [PLAY 🎮](results/nemochonk-nano/dist/index.html)
 
 - [Source code](https://github.com/laurentpayot/godzenlla/tree/main/results/nemochonk-nano)
 
