@@ -1,6 +1,6 @@
 # ⛩️🦖 Godzenlla
 
-Testing open weights models with Godzilla in a zen garden.
+Zen garden benchmarks with some Godzilla action!
 
 ## Prompt
 
@@ -8,9 +8,11 @@ Testing open weights models with Godzilla in a zen garden.
 
 ## Setup
 
-AMD Strix Halo 128GB with Ubuntu 26.10 running a llama.cpp server for a Pi agent in a Ubuntu 26.04 LXC container.
+AMD Strix Halo 128GB with Ubuntu 26.10 running a [llama.cpp](https://github.com/ggml-org/llama.cpp) server for a [Pi agent](https://pi.dev/) in a Ubuntu 26.04 LXC container.
 
 ## Results
+
+No speed benchmarks on purpose. Only the final result of the first shot.
 
 ### Qwen 4 35B A3B
 
