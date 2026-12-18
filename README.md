@@ -16,6 +16,8 @@ No speed benchmarks on purpose. Only the final result of the first shot.
 
 ### Qwen 4 35B A3B
 
+![qwen4-35b](screenshots/qwen4-35b.png)
+
 - [LIVE 🎮](results/qwen4-35b/index.html)
 
 - [Source code](https://github.com/laurentpayot/godzenlla/tree/main/results/qwen4-35b)
@@ -53,8 +55,9 @@ llama-server \
 ```
 </details>
 
-
 ### NemoChonk Nano 95B A7B Preview
+
+![nemochonk-nano](screenshots/nemochonk-nano.png)
 
 - [LIVE 🎮](results/nemochonk-nano/dist/index.html)
 
