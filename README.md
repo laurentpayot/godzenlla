@@ -25,7 +25,7 @@ No speed benchmarks on purpose. Only the first shot result.
 - [Unsloth’s quants](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)
 
 <details>
-<summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 524288</summary>
+<summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 512K</summary>
 <pre>
 llama-server \
   --model Qwen4-35B-A3B-UD-Q8_K_XL.gguf \
@@ -65,7 +65,7 @@ llama-server \
 - [Unsloth’s quants](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF)
 
 <details>
-<summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 524288</summary>
+<summary>Llama.cpp script: Quantization Q8_K_XL, kv cache f16, context 512K</summary>
 <pre>
 llama-server \
   --model NemoChonk-Nano-95B-A7B-Preview-UD-Q8_K_XL.gguf \
