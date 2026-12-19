@@ -14,7 +14,7 @@ AMD Strix Halo 128GB with Ubuntu 26.10 running a [llama.cpp](https://github.com/
 
 No speed benchmarks on purpose. Only the first shot result.
 
-### Muse Glimmer 1.5
+<!--### Muse Glimmer 1.5
 
 ![Godzilla](screenshots/muse-glimmer-1.5.png)
 
@@ -52,7 +52,7 @@ llama-server \
   --port 8012 \
   --host 0.0.0.0
 </pre>
-</details>
+</details>-->
 
 ### NemoChonk Nano 95B A7B Preview
 
