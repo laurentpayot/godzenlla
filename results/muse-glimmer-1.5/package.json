@@ -1,0 +1,10 @@
+{
+  "name": "kyotei-garden-godzilla",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Detailed 3D Japanese garden in Three.js — release a 10 m Godzilla that destroys it. Served on 0.0.0.0 for LAN use.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
